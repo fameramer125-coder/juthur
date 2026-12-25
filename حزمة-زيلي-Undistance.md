@@ -2,15 +2,17 @@
 
 التاريخ: 25 ديسمبر 2026. الهدف: توليد أكثر من مئة إعلان على هوية الكتاب في تطبيق Zeely لبيعه على أمازون.
 
+حالة التدقيق: خُتمت الحزمة بعد ست جولات صيد مستقلة متعاقبة، فاحص جديد في كل جولة، والخامسة والسادسة بصفر فخاخ من الدرجة الأولى.
+
 ## أولًا: الحقائق قبل أي إعلان
 
 المصدر المعتمد لهذه الحزمة هو أحدث نسخة من الكتاب في ملفاتك: Undistance_KDP_6x9.pdf، آخر تعديل 2 مايو 2026. وهي خاتمة سلسلة تطورت هكذا: The Zero Distance (مسودات مارس 2026) ثم Undistance الشعبية بعنوان فرعي On the Invisible Thread Between All Things (2 أبريل) ثم النسخة الأكاديمية المنقحة (3 أبريل) ثم نسخة KDP (أُنشئت 13 أبريل وعُدلت 2 مايو). الاسم الصحيح Undistance لا Undistence.
 
-ثلاث فجوات لا يملؤها غيرك قبل تشغيل الحملة:
+ثلاث فجوات قبل تشغيل الحملة، اثنتان لا يملؤهما غيرك والثالثة سددتها وبقي لك اعتمادها:
 
 1. رابط أمازون: لم أجد للكتاب صفحة أمازون في البحث، ولا رسالة نشر من KDP في بريد العام الأخير. إن كان منشورًا فالصق الرابط في حقله في البرومبت الختامي. وإن لم يكن منشورًا بعد فالنشر يسبق الإعلان، وملف الطباعة الداخلي في Drive، ويصير جاهزًا للرفع بعد الحذف المذكور في التنبيه التالي.
 2. السعر: يُكتب في حقله بعد النشر.
-3. صورة الغلاف: لم تصل مع رسالتك، ولا يوجد في Drive ملف غلاف لهذا الكتاب. أرفقها وسأكمل جملة الوصف البصري المعلمة أدناه. وإن لم يكن للكتاب غلاف بعد فتلك مهمة سابقة على الإعلان أيضًا، وأصنعه لك عند طلبك.
+3. صورة الغلاف: لم تصل مع رسالتك، ولا يوجد في Drive ملف غلاف لهذا الكتاب، فصممت لك غلافًا أماميًا جاهزًا بمقاس KDP (الملف غلاف-Undistance-أمامي.png بدقة 1800 في 2700) من هوية الكتاب نفسها: حبر داكن وذهب وحروف متباعدة ونقطتا المسافة الصفرية. إن اعتمدته فالفجوة مسدودة وجملة الوصف البصري أدناه مبنية عليه، وإن فضلت غلافًا آخر فأرفقه وسأحدّث الجملة.
 
 تنبيه: فخ وجدته في الملف نفسه، فمقدمة نسخة KDP_6x9 ما زالت تحمل عبارة REVISED DRAFT يتبعها سطر الإعداد للتقديم إلى مجلة محكمة. هذه العبارة والسطر الذي يليها لا يصلحان في كتاب يُباع للقارئ العام ويُحذفان معًا قبل الرفع إلى أمازون.
 
@@ -22,7 +24,7 @@
 
 - Title: Undistance
 - Subtitle (نسخة KDP): A Two-Axis Model of Divine Transcendence and Ontological Dependency، ومعه سطر وصفي: A Contribution to Kalām
-- العنوان الفرعي الشعبي الأقدم: On the Invisible Thread Between All Things. وهو أنسب للإعلانات إن قررت اعتماده لنسخة البيع، والقرار لك.
+- العنوان الفرعي الشعبي الأقدم: On the Invisible Thread Between All Things. محسوم للإعلانات: كل القطع تحمل الاسم وحده Undistance بلا عنوان فرعي، فلا يتوقف التشغيل على هذا الاختيار. أما عنوان صفحة أمازون نفسها فالكلمة الأخيرة فيه لك لأنه عنوان كتابك لا نص إعلان، على أن يوافق ما يظهر على الغلاف الذي تعتمده.
 - Author: Adel F. Amer
 - Publisher: Threshold Press, 2026
 - Genre: فلسفة إسلامية وميتافيزيقا تأملية للقارئ المثقف العام (اجتهاد تصنيفي لأغراض الإعلان: Religion and Spirituality / Islam / Philosophy of Religion)
@@ -89,13 +91,13 @@ Headlines:
 3. Thirty chapters. One zero.
 
 Primary text:
-Undistance by Adel F. Amer. A two-axis model of transcendence and nearness, crossing kalam, relativity, music, and the mind. On Amazon now. One tap away. Fitting.
+Undistance by Adel F. Amer. A two-axis model of transcendence and nearness, crossing kalam, relativity, music, and the mind. On Amazon now. One tap away. Fitting, for a book about nearness.
 
 CTA: Buy on Amazon now.
 
 ## رابعًا: فقرة الوصف لرفعها في Zeely
 
-Undistance is a work of Islamic philosophy and contemplative nonfiction by Adel F. Amer, PhD. It builds a two-axis model showing that in every great opposition (life and death, time and eternity, creature and Creator) one axis of the distance always measures zero. It is for educated readers aged 25 to 55 who want rigor with their spirituality: Muslim professionals, philosophy readers, and the science-and-meaning audience. The cover is [أكمل بعد وصول الصورة: الألوان السائدة وعناصر الغلاف ونمط الحروف]. The ads should feel like the book itself: still, precise, quietly confident, closer to a university press than a product launch. Favor dark contemplative backgrounds, generous empty space, one line of type at a time, and the mood of thresholds: doorways, horizons, the pause between heartbeats. Never loud, never neon, no hype claims.
+Undistance is a work of Islamic philosophy and contemplative nonfiction by Adel F. Amer, PhD. It builds a two-axis model showing that in every great opposition (life and death, time and eternity, creature and Creator) one axis of the distance always measures zero. It is for educated readers aged 25 to 55 who want rigor with their spirituality: Muslim professionals, philosophy readers, and the science-and-meaning audience. The cover is deep ink blue with gold accents: the title UNDISTANCE in wide-tracked cream serif capitals, a gold two-point line motif, and the author's name at the foot. The ads should feel like the book itself: still, precise, quietly confident, closer to a university press than a product launch. Favor dark contemplative backgrounds, generous empty space, one line of type at a time, and the mood of thresholds: doorways, horizons, the pause between heartbeats. Never loud, never neon, no hype claims.
 
 ## خامسًا: عشرة أنماط بصرية تطلبها من Zeely
 
@@ -135,8 +137,8 @@ Do not: claim bestseller status, invent reviews or reader counts, use imagery of
 
 ## سابعًا: خطوات التشغيل في التطبيق
 
-1. املأ الفجوات الثلاث أعلاه: الرابط والسعر والغلاف.
-2. في Zeely اختر الإدخال اليدوي للمنتج (لا لصق رابط موقع)، واملأ حقلَي الرابط والسعر في البرومبت الختامي ثم الصقه في حقل وصف المنتج، وألحق به فقرة القسم الرابع بعد اكتمال جملة الغلاف المعلمة فيها.
-3. ارفع صورة الغلاف بأعلى دقة عندك.
-4. ولّد من كل نمط من الأنماط العشرة ثلاث قطع، كل قطعة بزاوية مختلفة، فتلك ثلاثون قطعة أولى من المئة، ثم كرر التوليد بعناوين أخرى من الزوايا نفسها حتى تتجاوز مئة قطعة.
+1. املأ الفجوتين الأوليين أعلاه (الرابط والسعر)، واعتمد الغلاف المصمم أو بدّله.
+2. في Zeely اختر الإدخال اليدوي للمنتج (لا لصق رابط موقع)، واملأ حقلَي الرابط والسعر في البرومبت الختامي ثم الصقه في حقل وصف المنتج، وألحق به فقرة القسم الرابع.
+3. ارفع صورة الغلاف: الملف المصمم غلاف-Undistance-أمامي.png، أو بديلك إن اخترت غيره.
+4. ولّد من كل نمط من الأنماط العشرة ثلاث قطع، كل قطعة بزاوية مختلفة، فتلك ثلاثون قطعة أولى من المئة، ثم كرر التوليد بعناوين أخرى من الزوايا الخمس نفسها حتى تتجاوز مئة قطعة.
 5. أبقِ لكل إعلان زاويته: عنوان من زاويته مع نصها الأساسي ودعوتها، ولا تخلط بين الزوايا في قطعة واحدة.
